@@ -1,0 +1,14 @@
+{
+  "registry": {
+    "scope": "genlayer-foundation"
+  },
+  "packages": [
+    {
+      "name": "genswarms-oracle",
+      "dir": ".",
+      "kind": "handler",
+      "description": "Oracle keeper objects: create and resolve Intelligent Oracle v2 contracts on GenLayer from a swarm (router + shards, end_date / next_event strategies, owner ack protocol, evidence window, admin void, SourceCheck preflight, health alerts)",
+      "module": "Genswarms.Oracle"
+    }
+  ]
+}
